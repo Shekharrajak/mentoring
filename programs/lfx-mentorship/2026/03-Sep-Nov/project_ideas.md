@@ -48,5 +48,5 @@ CNCF - Kubeflow: Evolve SparkClient into Kubeflow's Unified Data Processing Laye
 - Mentor(s):
   - Shekhar Rajak (@shekharrajak, rshekhar.prasad@gmail.com)
   - Tariq Hasan ()
-  - Sameer Yadav (@Goku2099, <email>)
+  - Rishabh Singh ()
 - Upstream Issue: <todo>
